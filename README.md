@@ -20,15 +20,15 @@ Analyzed 3.45M+ CFPB consumer complaints using BigQuery SQL to identify financia
 
 ### Executive Summary
 
-![Executive Summary](screenshots/executive-summary.png)
+![Executive Summary](executive_summary.png)
 
 ### Company Risk Drilldown
 
-![Company Risk Drilldown](screenshots/company-risk-drilldown.png)
+![Company Risk Drilldown](company_risk_drilldown.png)
 
 ### Complaint Trends Analysis
 
-![Complaint Trends Analysis](screenshots/complaint-trends-analysis.png)
+![Complaint Trends Analysis](complaint_trend_analysis.png)
 
 **[View Interactive Looker Studio Dashboard](https://datastudio.google.com/s/ut_nbkxWIJU)**
 
