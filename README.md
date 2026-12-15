@@ -16,6 +16,12 @@ Analyzed 3.45M+ CFPB consumer complaints using BigQuery SQL to identify financia
 - **Trend coverage:** December 2011 – August 2022
 - **Key fields:** Company, Product, State, Date Received, Timely Response, Consumer Disputed
 
+## Data Sources
+
+- **BigQuery:** Data storage, SQL analysis, and risk scoring.
+- **Google Sheets:** https://docs.google.com/spreadsheets/d/1UOkutw_uzShPTMVTYxu_jtijsJbYo2pOvS7o-RLp9pY/edit?usp=sharing
+
+  
 ## Dashboard Preview
 
 ### Executive Summary
